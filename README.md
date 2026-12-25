@@ -2,7 +2,7 @@
 **Nama:** Muhammad Yusuf Qardhawi  
 **NRP:** 5053241026  
 **Mata Kuliah / Kelas:** Pengembangan Backend Dasar M  
-**Video Demo YouTube:** [Video Youtube](https://youtu.be/flfrE1wKvRs) / https://youtu.be/flfrE1wKvRs
+**Video Demo YouTube:** [Video Youtube](https://www.youtube.com/watch?v=xrung05C7ik) / [https://youtu.be/flfrE1wKvRs](https://www.youtube.com/watch?v=xrung05C7ik)
 ---
 ## Deskripsi Proyek
 REST API sederhana untuk studi kasus **Toko Mini** menggunakan bahasa **Go** dan database **PostgreSQL** dengan pemisahan layer `handler`, `service`, dan `repository`.
